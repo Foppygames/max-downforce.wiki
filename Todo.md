@@ -1,5 +1,5 @@
-* slow down off road
-* bump effect on wheel off road
+* ~slow down off road~
+* ~bump effect on wheel off road~
 * collisions between cars and scenery
 * collisions between cars
 * cpu cars steer around other cars
