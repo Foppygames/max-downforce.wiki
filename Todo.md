@@ -6,11 +6,11 @@
 * keep track of and display player position
 * game over when player car destroyed
 * game completed after set number of laps completed
-* title screen with option to start
-* windowed/full screen option
+* ~title screen with option to start~
+* ~windowed/full screen option~
 * place start at correct spot for number of cars on grid (pick correct startZ)
-* engine sound: basic pitch
-* engine sound: simulated gear changes
+* ~engine sound: basic pitch~
+* ~engine sound: simulated gear changes~
 * engine sound: opponent sound + doppler effect
 * controls: drifting
 * effects: engine flashes, sparks, (skidding) smoke, grass, brake light
