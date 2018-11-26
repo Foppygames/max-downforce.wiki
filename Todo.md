@@ -5,8 +5,8 @@
 * gameplay: game over when player car destroyed
 * ai: cpu cars steer around other cars
 * gameplay: keep track of and display player position
-* gameplay: count laps
-* gameplay: game completed after set number of laps completed
+* ~gameplay: count laps~
+* ~gameplay: game completed after set number of laps completed~
 * ~title screen with option to start~
 * ~windowed/full screen option~
 * place start at correct spot for number of cars on grid (pick correct startZ)
