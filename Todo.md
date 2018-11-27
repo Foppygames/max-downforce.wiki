@@ -13,6 +13,8 @@
 * ~sound: engine sound, basic pitch~
 * ~sound: engine sound, simulated gear changes~
 * sound: engine opponent sound + doppler effect
+* sound: crowds cheering in stadium section
+* sound: chime/ping/tune when completing a lap
 * controls: drifting
 * controls: slipstreaming
 * effects: engine flashes, sparks, (skidding) smoke, grass, brake light
