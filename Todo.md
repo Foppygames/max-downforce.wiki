@@ -16,6 +16,7 @@
 * controls: drifting
 * controls: slipstreaming
 * effects: engine flashes, sparks, (skidding) smoke, grass, brake light
+* effects: flag for last lap, flag for finish
 * theme: hockenheim / green / forest / signs
 * gameplay: yellow flags left or right for slowed down/crashed cars left or right
 * gameplay: blue flags
