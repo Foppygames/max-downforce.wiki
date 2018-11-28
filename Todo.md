@@ -3,7 +3,9 @@
 * gameplay: cars collide with scenery
 * gameplay: cars collide with cars
 * gameplay: game over when player car destroyed
+* gameplay: crashed cpu cars are removed or remain as wrecks?
 * ai: cpu cars steer around other cars
+* ai: cpu cars can crash off screen (simulated in blip system)
 * gameplay: keep track of and display player position
 * ~gameplay: count laps~
 * ~gameplay: game completed after set number of laps completed~
