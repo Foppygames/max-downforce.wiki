@@ -1,7 +1,7 @@
 * ~slow down off road~
 * ~bump effect on wheel off road~
-* gameplay: cars collide with scenery
-* gameplay: cars collide with cars
+* ~gameplay: cars collide with scenery~
+* ~gameplay: cars collide with cars~
 * gameplay: game over when player car destroyed
 * gameplay: crashed cpu car wrecks are removed after delay
 * ai: cpu cars steer around other cars
