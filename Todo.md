@@ -6,7 +6,7 @@
 * gameplay: crashed cpu car wrecks are removed after delay
 * ai: cpu cars steer around other cars
 * ai: cpu cars can crash off screen (simulated in blip system)
-* gameplay: keep track of and display player position
+* ~gameplay: keep track of and display player position~
 * ~gameplay: count laps~
 * ~gameplay: game completed after set number of laps completed~
 * ~title screen with option to start~
