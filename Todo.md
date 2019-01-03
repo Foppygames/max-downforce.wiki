@@ -11,7 +11,7 @@
 * ~gameplay: game completed after set number of laps completed~
 * ~title screen with option to start~
 * ~windowed/full screen option~
-* place start at correct spot for number of cars on grid (pick correct startZ)
+* ~place start at correct spot for number of cars on grid (pick correct startZ)~
 * ~sound: engine sound, basic pitch~
 * ~sound: engine sound, simulated gear changes~
 * sound: engine opponent sound + doppler effect
