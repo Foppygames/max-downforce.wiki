@@ -19,3 +19,4 @@
 * effects: flag for last lap, flag for finish
 * theme: hockenheim / green / forest / signs
 * gameplay: yellow flags left or right for slowed down/crashed cars left or right
+* gameplay: add timer that resets per lap, game over if timer reaches zero
